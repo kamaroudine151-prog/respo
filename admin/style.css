@@ -1,0 +1,48 @@
+body {
+background: linear-gradient(to right, #f8fff4, #e9fce6);
+}
+.card {
+border-radius: 15px;
+box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+.btn-success {
+background-color: #198754;
+border: none;
+}
+.btn-success:hover {
+background-color: #157347;
+transform: scale(1.03);
+}
+body { 
+    background: linear-gradient(to right, #f8fff4, #e9fce6); 
+    font-family: 'Segoe UI', sans-serif;
+}
+.header-hero { 
+    background:#198754; 
+    color:#fff; 
+    padding:60px 15px; 
+    text-align:center; 
+    border-bottom: 5px solid #145c38;
+}
+.card-student, .card { 
+    border-radius:12px; 
+    transition: transform .2s ease;
+}
+.card-student:hover, .card:hover {
+    transform: translateY(-3px);
+}
+.candidate-badge { font-weight:600; }
+footer { 
+    background-color: #212529; 
+    color: white; 
+    text-align: center; 
+    padding: 20px 0; 
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+/* Responsive */
+@media (max-width:768px) {
+    .header-hero h1 { font-size:1.8rem; }
+    .navbar-brand { font-size: 1.2rem; }
+    .card { margin-bottom: 1rem; }
+}

@@ -1,0 +1,155 @@
+/* Règles de base pour améliorer la lisibilité mobile */
+body {
+  background: linear-gradient(to right, #f8fff4, #e9fce6);
+  overflow-x: hidden;
+}
+
+header h1 {
+  font-size: 2rem; /* taille plus petite sur mobile */
+}
+
+header p {
+  font-size: 1rem;
+}
+
+/* Header trop haut sur mobile */
+header .container {
+  height: auto !important;
+  padding: 2rem 1rem;
+}
+
+/* Boutons */
+.btn {
+  font-size: 1rem;
+  padding: 10px 20px;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+/* Cartes des gagnants */
+.winner-card {
+  border: 3px solid #28a745;
+  border-radius: 15px;
+  padding: 20px;
+  background-color: #e9f7ef;
+  transition: transform 0.3s ease;
+}
+.winner-card:hover {
+  transform: scale(1.03);
+}
+
+/* Texte adaptatif */
+h1, h2, h3 {
+  word-wrap: break-word;
+}
+
+/* Ajustement pour petits écrans */
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.8rem !important;
+  }
+  h2 {
+    font-size: 1.4rem !important;
+  }
+  .container-fluid {
+    padding: 0 1rem !important;
+  }
+  .winner-card {
+    margin-bottom: 20px;
+  }
+  .list-group-item {
+    font-size: 0.95rem;
+  }
+}
+
+.vote-section {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.vote-section h3 {
+  color: #198754;
+  font-weight: bold;
+}
+.btn-vote {
+  transition: all 0.3s;
+}
+.btn-vote:hover {
+  transform: scale(1.05);
+}
+
+header {
+  background-color: #198754;
+  color: white;
+  padding: 60px 0;
+  text-transform: uppercase;
+}
+header h1 {
+  font-weight: 800;
+}
+section {
+  text-align: center;
+  margin-top: 60px;
+}
+.message {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: auto;
+}
+.message h2 {
+  color: #198754;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.btn-home {
+  margin-top: 30px;
+  transition: all 0.3s;
+}
+.btn-home:hover {
+  transform: scale(1.05);
+}
+body {
+  background: linear-gradient(to right, #f3fff3, #eaffea);
+  font-family: 'Poppins', sans-serif;
+}
+header {
+  background-color: #198754;
+  color: white;
+  padding: 60px 0;
+  text-transform: uppercase;
+}
+header h1 {
+  font-weight: 800;
+}
+.result-box {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px;
+}
+.result-box h2 {
+  color: #198754;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.result {
+  margin-top: 20px;
+}
+.result h4 {
+  color: #333;
+  font-weight: 600;
+}
+.badge {
+  font-size: 1rem;
+  padding: 8px 12px;
+}
